@@ -9,7 +9,7 @@
             </span>
       </animated-image>
 </p>
-<h3 align="center">A Senior Software Engineer, Senior Artificial Intelligence, Senior Data Scientist and Analyst, An Mentor and A Blogger</h3>
+<h3 align="center">A Software Engineer, Artificial Intelligence, Data Scientist and Analyst</h3>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=rizanqardafil" alt="rizanqardafil" /> </p>
 
