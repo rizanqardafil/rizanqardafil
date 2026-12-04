@@ -1,124 +1,121 @@
-<h1 align="center">Hi 👋, I'm Rizan Qardafil ✨</h1>
-<p dir="auto">
-      <animated-image data-catalyst="">
-            <a href="#" rel="nofollow" data-target="#" hidden="">
-                  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" style="max-width: 100%;" data-target="animated-image.originalImage" hidden="">
-            </a>
-            <span class="AnimatedImagePlayer" data-target="animated-image.player">
-              <a data-target="animated-image.replacedLink" class="AnimatedImagePlayer-images" href="#"></a>
-            </span>
-      </animated-image>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Rizan%20Qardafil%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20Full-Stack&descAlignY=58&descSize=18" alt="header" />
 </p>
-<h3 align="center">A Software Engineer, Artificial Intelligence, Data Scientist and Analyst</h3>
-
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=rizanqardafil" alt="rizanqardafil" /> </p>
 
 <p align="center">
-  <a href="https://github.com/rizanqardafil?tab=followers">
-    <img src="https://img.shields.io/github/followers/naufaldi?label=Followers&logo=GitHub&style=for-the-badge" alt="GitHub badge" />
-  </a>
-  <a href="http://twitter.com/R1z4n">
-    <img src="https://img.shields.io/twitter/follow/R1z4n?label=Twitter&logo=twitter&style=for-the-badge" />
+  <a href="https://rizanqardafil.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+internal+platforms+for+aquaculture+%F0%9F%90%9F;Node.js+%C2%B7+NestJS+%C2%B7+Vue+%C2%B7+PostgreSQL;From+PRD+to+production+%E2%80%94+end+to+end;Currently+learning+SAP+ABAP+%F0%9F%93%A6" alt="Typing SVG" />
   </a>
 </p>
 
-### Personal Stuff
-
-- 🔭 I’m currently working for [Sociolla](https://www.sociolla.com/);
-- 👨🏼‍💻 **Open for Freelance Project** slicing / convert design to a website
-- 👨‍🏫 Mentor Frontend Stuff at [MOFON]()
-- 💻 All of my projects are available at [https://rizanqardafil.vercel.app/](https://rizanqardafil.vercel.app/)
-- 💬 Ask me about Javascript, CSS, UX Reasearch, and Scrum, I am happy to help;
-- 📝 I regulary write articles on []()
-- 📫 How to reach me: [@R1z4n](https://twitter.com/R1z4n) or email me at **rizanqardafil.dev@gmail.com** ;
-
-### 👨‍💻 Tech Stack & Tools
-
-- Experienced in :
-  <p></p>
-  <p>
-    <img alt="Python" src="https://img.shields.io/badge/Python-0000EE?style=flat&logo=python&logoColor=white"/>
-    <img alt="Golang" src="https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white"/>
-    <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-    <img alt="PHP" src="https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white"/>
-    <img alt="Javascript" src="https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E"/>
-    <img alt="Dart" src="https://img.shields.io/badge/Dart-1565C0?style=flat&logo=dart&logoColor=white"/>
-    <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-0D91D6?style=flat&logo=kotlin&logoColor=white"/>
-    <img alt="JQuery" src="https://img.shields.io/badge/jQuery-0769AD?style=flate&logo=jquery&logoColor=white"/>
-    <img alt="Laravel" src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white"/>
-    <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white">
-    <img alt="SQLite" src="https://img.shields.io/badge/sqlite-%23ED8B00.svg?style=flat&logo=sqlite&logoColor=white)"/>
-    <img alt="MySQL" src="https://img.shields.io/badge/mysql-%23777BB4.svg?style=flat&logo=mysql&logoColor=white"/>
-    <img alt="PostgreSQL" src="https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white"/>
-    <img alt="Tensorflow" src="https://img.shields.io/badge/Tensorflow-FFA000?style=flat&logo=tensorflow&logoColor=white"/>
-    <img alt="Numpy" src="https://img.shields.io/badge/Numpy-00ACC1?style=flat&logo=numpy&logoColor=white"/>
-    <img alt="Pandas" src="https://img.shields.io/badge/Pandas-1A237E?style=flat&logo=pandas&logoColor=white"/>
-    <img alt="Flask" src="https://img.shields.io/badge/Flask-212121?style=flat&logo=flask&logoColor=white"/>
-  </p>
-  <p>
-    <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=Jira&logoColor=white"/>
-    <img alt="Git" src="https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white"/>
-    <img alt="Sonarqube" src="https://img.shields.io/badge/sonarqube-%0769AD.svg?style=flat&logo=sonarqube&logoColor=FFFFFF"/>
-    <img alt="Github" src="https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white"/>
-    <img alt="Gitlab" src="https://img.shields.io/badge/GitLab-330F63?style=flat&logo=gitlab&logoColor=white"/>
-    <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white"/>
-  </p>
-- Currently learning :
-  <p></p>
-  <p>
-    <img alt="AWS" src="https://img.shields.io/badge/Amazon_AWS-FF9900?style=flat&logo=amazonaws&logoColor=white"/>
-    <img alt="Mongodb" src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white"/>
-    <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white"/>
-    <img alt="GraphQL" src="https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white"/>
-    <img alt="Jenkins" src="https://img.shields.io/badge/jenkins-%232C5263.svg?style=flate&logo=jenkins&logoColor=white"/>
-    <img alt="Docker" src="https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white"/>
-    <img alt="Kubernetes" src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white"/>
-    <img alt="Redis" src="https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white"/>
-  </p>
-
-### 💡 Github Stats
-
-<table>
-  <thead>
-    <tr>
-      <th width="500px">
-            <img align="center" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=rizanqardafil&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark" />    
-      </th>
-      <th width="500px">
-          <img align="center" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs?username=rizanqardafil&hide=CSS,Javascript,HTML&langs_count=6&layout=compact&count_private=true&theme=github_dark" />
-      </th>
-    </tr>
-    <tr>
-       <th colspan="2">
-        <img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=rizanqardafil&theme=tokyonight_duo&date_format=d%20M%20Y" />
-       </th>
-    </tr>
-  </thead>
-</table>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rizanqardafil&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+  <a href="https://github.com/rizanqardafil?tab=followers">
+    <img src="https://img.shields.io/github/followers/rizanqardafil?label=Followers&logo=github&style=flat&color=0e75b6" alt="followers" />
+  </a>
+  <a href="https://twitter.com/R1z4n">
+    <img src="https://img.shields.io/twitter/follow/R1z4n?label=Follow&logo=x&style=flat&color=0e75b6" alt="X / Twitter" />
+  </a>
+</p>
 
 ---
 
-## 🔗 Connect with me
+### 🧑‍💻 About Me
 
-<!-- png icons from https://iconscout.com/ -->
+```js
+const rizan = {
+  role:        "Software Engineer",
+  company:     "JAPFA — Aquaculture Division",
+  focus:       ["Backend (Node.js / NestJS)", "Frontend (Vue / Nuxt)", "Data & Reporting"],
+  building:    ["KPI master-data portal", "Laboratory Information Management System (LIMS)", "Document-flow tracking system"],
+  learning:    ["SAP ABAP", "Cloud & DevOps"],
+  askMeAbout:  ["REST API design", "PostgreSQL", "Vue", "Clean code & code review", "Scrum"],
+  funFact:     "I write the docs before anyone asks for them 📝",
+};
+```
 
-<a href="https://https://rizanqardafil.vercel.app/" class="padded"><img align="left" alt="https://https://rizanqardafil.vercel.app/" width="28px" src="./res/website.png" /></a>
-<a href="https://youtube.com/rizanqardafil" class="padded"><img align="left" alt="rizanqardafil" width="28px" src="./res/youtube.png" /></a>
-<a href="https://telegram.dog/rizanqardafil" class="padded"><img align="left" alt="rizanqardafil" width="28px" src="./res/telegram.png" /></a>
-<a href="https://twitter.com/rizanqardafil" class="padded"><img align="left" alt="rizanqardafil" width="28px" src="./res/twitter.png" /></a>
-<a href="https://linkedin.com/in/rizanqardafil" class="padded"><img align="left" alt="rizanqardafil" width="28px" src="./res/linkedin.png" /></a>
-</br>
+- 🏢 Currently a **Software Engineer at [JAPFA](https://www.japfacomfeed.co.id/)**, building internal platforms used by the aquaculture business — from PRD to production.
+- 🛠️ Day to day: designing **REST APIs**, **PostgreSQL schemas & migrations**, **Vue dashboards**, OpenAPI / Postman docs, and production go-lives.
+- 🔐 I care about **security & reliability**: role-based access, auth hardening, rate limiting, and code reviews.
+- 📚 Currently learning **SAP ABAP** to bridge web apps and the ERP world.
+- 🌐 Portfolio: **[rizanqardafil.vercel.app](https://rizanqardafil.vercel.app/)**
+- 📫 Reach me: **rizanqardafil.dev@gmail.com** · [@R1z4n](https://twitter.com/R1z4n)
 
-<!--
+---
 
-### Github Stats
+### ⚙️ Tech Stack
 
-<p>&nbsp;
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=rizanqardafil&show_icons=true" alt="rizanqardafil" />
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,go,java,php,dart,kotlin&perline=8" alt="languages" />
+</p>
+
+**Backend & Frameworks**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,flask,prisma&perline=8" alt="backend" />
+</p>
+
+**Frontend & Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,html,css,tailwind,bootstrap,flutter&perline=8" alt="frontend" />
+</p>
+
+**Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,redis&perline=8" alt="databases" />
+</p>
+
+**DevOps, Cloud & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,gitlab,github,docker,kubernetes,aws,nginx,postman,vitest,jenkins&perline=10" alt="tools" />
+</p>
+
+**Data & AI**
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn&perline=8" alt="data" />
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
+
+**Workflow**
+<p>
+  <img alt="Jira" src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
+  <img alt="Swagger" src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+  <img alt="SonarQube" src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" />
+  <img alt="SAP" src="https://img.shields.io/badge/SAP%20ABAP-learning-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rizanqardafil&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rizanqardafil&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-    <a href="https://linkedin.com/in/rizanqardafil" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="naufaldi" height="30" width="30" /></a>
-    <a href="https://twitter.com/R1z4n" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="naufaldi" height="30" width="30" /></a>
-    <a href="https://medium.com/@rizanqardafil" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/medium.svg" alt="@pbteja1998" height="30" width="30" /></a>
-</p> -->
+  <img src="https://streak-stats.demolab.com?user=rizanqardafil&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rizanqardafil&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+</p>
+
+---
+
+### 🔗 Connect With Me
+
+<p align="center">
+  <a href="https://rizanqardafil.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/rizanqardafil"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/R1z4n"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://medium.com/@rizanqardafil"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://telegram.dog/rizanqardafil"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:rizanqardafil.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer" />
+</p>
