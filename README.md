@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://rizanqardafil.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=720&lines=I+ship+production+systems%2C+end+to+end+%F0%9F%9A%80;REST+APIs+%C2%B7+PostgreSQL+%C2%B7+Vue+dashboards;Bridging+web+apps+and+SAP+with+ABAP+%E2%9A%A1;Secure+by+default.+Documented+by+habit." alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=720&lines=I+ship+production+systems%2C+end+to+end+%F0%9F%9A%80;REST+APIs+%C2%B7+PostgreSQL+%C2%B7+Vue+dashboards;Bridging+web+apps+and+SAP+with+ABAP+%E2%9A%A1;Designing+systems+that+scale+%F0%9F%8F%9B%EF%B8%8F;AI-assisted+engineering%2C+every+day+%F0%9F%A4%96" alt="typing" />
   </a>
 </p>
 
@@ -23,9 +23,9 @@ const rizan: Engineer = {
   role:       "Senior Software Engineer",
   company:    "JAPFA · Aquaculture Division",
   location:   "Indonesia 🇮🇩",
-  expertise:  ["Backend Engineering", "Full-Stack Web", "SAP ABAP", "Data & Reporting"],
+  expertise:  ["Software Architecture", "Backend & Full-Stack", "AI Engineering", "SAP ABAP", "Data"],
   principles: ["Ship it end to end", "Secure by default", "Docs are part of done"],
-  askMeAbout: ["API design", "PostgreSQL performance", "Vue", "SAP integration", "Code review"],
+  askMeAbout: ["System design", "API design", "PostgreSQL", "AI coding agents", "SAP integration"],
 };
 ```
 
@@ -46,16 +46,16 @@ const rizan: Engineer = {
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3>🔐 Security</h3>
-      Token-based identity, role guards on every route, parameterized SQL, and reviews that look for IDOR and race conditions.
+      <h3>🏛️ Architecture</h3>
+      Service boundaries, <b>API gateway</b>, schema &amp; data modeling, OpenAPI contracts. Choosing trade-offs deliberately, from PRD to design.
     </td>
     <td width="33%" valign="top">
-      <h3>🚀 Delivery</h3>
-      From PRD to production go-live: CI on GitLab, Docker / Kubernetes, AWS RDS, release checklists.
+      <h3>🤖 AI Engineering</h3>
+      <b>AI coding agents</b> in the daily workflow: prompt &amp; context engineering, AI-assisted review. ML background with <b>TensorFlow &amp; Pandas</b>.
     </td>
     <td width="33%" valign="top">
-      <h3>📘 Documentation</h3>
-      OpenAPI / Swagger, Postman collections, user guides and technical specs, written alongside the code.
+      <h3>🔐 Security &amp; Delivery</h3>
+      Role guards on every route, parameterized SQL, IDOR &amp; race-condition reviews. CI on GitLab, Docker / Kubernetes, AWS, production go-lives.
     </td>
   </tr>
 </table>
@@ -79,6 +79,8 @@ const rizan: Engineer = {
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
   <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube" />
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
