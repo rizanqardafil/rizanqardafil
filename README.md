@@ -51,7 +51,7 @@ const rizan: Engineer = {
     </td>
     <td width="33%" valign="top">
       <h3>🤖 AI Engineering</h3>
-      <b>AI coding agents</b> in the daily workflow: prompt &amp; context engineering, AI-assisted review. ML background with <b>TensorFlow &amp; Pandas</b>.
+      Ex-<b>ML Engineer</b>: built face liveness detection &amp; face-vs-ID verification (MTCNN, OpenCV, gRPC). Published research on <b>semantic retrieval</b> (JJCIT 2023). Today: <b>AI coding agents</b> in the daily workflow.
     </td>
     <td width="33%" valign="top">
       <h3>🔐 Security &amp; Delivery</h3>
@@ -81,6 +81,7 @@ const rizan: Engineer = {
   <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube" />
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
