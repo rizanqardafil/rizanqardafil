@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+  <defs>
+    <linearGradient id="f1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="f2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.3"/>
+    </linearGradient>
+    <style>
+      .w1{animation:drift 9s ease-in-out infinite alternate}
+      .w2{animation:drift 13s ease-in-out infinite alternate-reverse}
+      @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+      .t{font:600 16px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#e2e8f0;letter-spacing:2px}
+    </style>
+  </defs>
+  <g class="w2"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 T1500 30 V120 H0Z" fill="url(#f2)"/></g>
+  <g class="w1"><path d="M0 50 Q150 20 300 50 T600 50 T900 50 T1200 50 T1500 50 V120 H0Z" fill="url(#f1)"/></g>
+  <text x="600" y="95" text-anchor="middle" class="t">THANKS FOR VISITING  ·  LET'S BUILD SOMETHING GREAT</text>
+</svg>
